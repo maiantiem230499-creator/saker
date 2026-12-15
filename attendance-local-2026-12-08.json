@@ -1,0 +1,231 @@
+{
+  "format": 1,
+  "revision": 5,
+  "school": "専門学校ニホン国際ITカレッジ",
+  "students": [
+    {
+      "id": "7547e7a1-4859-4457-a611-23c668f4eb6d",
+      "number": "24063",
+      "name": "DINH　ANH　TUAN",
+      "kana": "ディン　アン　トゥアン",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "cabbf9f6-5934-4004-bd88-a0f2a27a0379",
+          "classId": "c091da07-db3d-468a-b54a-6a353e7c9fe0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "3e70b6ee-00b2-4806-a177-e8a7615ee862",
+          "subjectId": "6a946dbc-35bd-4a41-8456-faa24edc5d35",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    }
+  ],
+  "classes": [
+    {
+      "id": "c091da07-db3d-468a-b54a-6a353e7c9fe0",
+      "name": "3-1",
+      "year": "2024"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "6a946dbc-35bd-4a41-8456-faa24edc5d35",
+      "code": "IT",
+      "name": "システム開発",
+      "start": "2026-04-01",
+      "end": "2027-03-24"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "9b0dcb7a-1ad8-425c-94f7-995eab5b019d",
+      "date": "2026-12-08",
+      "period": "AM1",
+      "classId": "c091da07-db3d-468a-b54a-6a353e7c9fe0",
+      "subjectId": "6a946dbc-35bd-4a41-8456-faa24edc5d35",
+      "teacherId": "admin",
+      "state": "held",
+      "className": "3-1",
+      "subjectName": "システム開発",
+      "teacherName": "管理者（確認用）"
+    }
+  ],
+  "attendance": {
+    "9b0dcb7a-1ad8-425c-94f7-995eab5b019d": {
+      "version": 1,
+      "records": {
+        "7547e7a1-4859-4457-a611-23c668f4eb6d": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        }
+      },
+      "updatedAt": "2026-12-08T02:01:43.167Z",
+      "updatedBy": "admin"
+    }
+  },
+  "holidays": [],
+  "users": [
+    {
+      "id": "admin",
+      "login": "admin",
+      "name": "管理者（確認用）",
+      "role": "admin",
+      "active": true,
+      "classes": [],
+      "mustChange": false
+    },
+    {
+      "id": "office",
+      "login": "office",
+      "name": "教務（確認用）",
+      "role": "office",
+      "active": true,
+      "classes": [],
+      "mustChange": false
+    },
+    {
+      "id": "teacher",
+      "login": "teacher",
+      "name": "教員（確認用）",
+      "role": "teacher",
+      "active": true,
+      "classes": [],
+      "mustChange": false
+    }
+  ],
+  "audit": [
+    {
+      "id": "7db84fcf-ee87-492a-956f-c9bf6c5d4c93",
+      "time": "2026-12-08T01:57:48.934Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ classes",
+      "target": "c091da07-db3d-468a-b54a-6a353e7c9fe0",
+      "before": null,
+      "after": {
+        "id": "c091da07-db3d-468a-b54a-6a353e7c9fe0",
+        "name": "3-1",
+        "year": "2024"
+      },
+      "reason": ""
+    },
+    {
+      "id": "5b70a235-3f3e-423b-b2db-b139723a2dfe",
+      "time": "2026-12-08T01:58:59.468Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ subjects",
+      "target": "6a946dbc-35bd-4a41-8456-faa24edc5d35",
+      "before": null,
+      "after": {
+        "id": "6a946dbc-35bd-4a41-8456-faa24edc5d35",
+        "code": "IT",
+        "name": "システム開発",
+        "start": "2026-04-01",
+        "end": "2027-03-24"
+      },
+      "reason": ""
+    },
+    {
+      "id": "e8b1c757-b035-40b2-9cd0-b73aad1bec53",
+      "time": "2026-12-08T01:59:37.231Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ students",
+      "target": "7547e7a1-4859-4457-a611-23c668f4eb6d",
+      "before": null,
+      "after": {
+        "id": "7547e7a1-4859-4457-a611-23c668f4eb6d",
+        "number": "24063",
+        "name": "DINH　ANH　TUAN",
+        "kana": "ディン　アン　トゥアン",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "cabbf9f6-5934-4004-bd88-a0f2a27a0379",
+            "classId": "c091da07-db3d-468a-b54a-6a353e7c9fe0",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": [
+          {
+            "id": "3e70b6ee-00b2-4806-a177-e8a7615ee862",
+            "subjectId": "6a946dbc-35bd-4a41-8456-faa24edc5d35",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ]
+      },
+      "reason": ""
+    },
+    {
+      "id": "ee5cd885-9ef8-4b03-9dfd-beb61bb73aec",
+      "time": "2026-12-08T02:01:29.501Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "授業",
+      "target": "9b0dcb7a-1ad8-425c-94f7-995eab5b019d",
+      "before": null,
+      "after": {
+        "id": "9b0dcb7a-1ad8-425c-94f7-995eab5b019d",
+        "date": "2026-12-08",
+        "period": "AM1",
+        "classId": "c091da07-db3d-468a-b54a-6a353e7c9fe0",
+        "subjectId": "6a946dbc-35bd-4a41-8456-faa24edc5d35",
+        "teacherId": "admin",
+        "state": "held",
+        "className": "3-1",
+        "subjectName": "システム開発",
+        "teacherName": "管理者（確認用）"
+      },
+      "reason": ""
+    },
+    {
+      "id": "0901ac05-90c0-40d9-a626-804f9e13e37d",
+      "time": "2026-12-08T02:01:43.167Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "出欠",
+      "target": "9b0dcb7a-1ad8-425c-94f7-995eab5b019d",
+      "before": {
+        "studentId": "7547e7a1-4859-4457-a611-23c668f4eb6d",
+        "status": "unset",
+        "minutes": null,
+        "reason": ""
+      },
+      "after": {
+        "studentId": "7547e7a1-4859-4457-a611-23c668f4eb6d",
+        "status": "present",
+        "minutes": 0,
+        "reason": ""
+      },
+      "reason": "初回入力"
+    }
+  ],
+  "closures": [],
+  "rules": [
+    {
+      "id": "v1",
+      "start": "2000-01-01",
+      "lateEvery": 3
+    }
+  ],
+  "periods": [
+    "AM1",
+    "AM2",
+    "PM1",
+    "PM2"
+  ],
+  "teacherEditOthers": false,
+  "backupDir": "JSONファイルとして保存",
+  "checklist": {}
+}
